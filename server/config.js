@@ -14,7 +14,7 @@ module.exports = {
     per_message_deflate: { // Compress websocket messages, saves a lot of bandwidth on big packets. Replace the object with "false" to disable.
         threshold: 1024, // Don't bother compressing messages smaller than this.
         concurrencyLimit: 10, // How many messages can be compressed at once.
-        zlibDeflateOptions: {
+        zlibDefteOptions: {
             level: 3, // 1 (fast) - 9 (small). 3 is plenty for game traffic.
             memLevel: 8 // 1-9. Higher uses more memory per player for slightly smaller packets.
         }
@@ -83,7 +83,7 @@ module.exports = {
             }
         },
         {
-            share_client_server: false,
+/*            share_client_server: false,
             host: "localhost:3002",
             port: 3002,
             id: "lb",
@@ -176,7 +176,7 @@ module.exports = {
             }
         }
     ],
-
+*/
     // Web Server
     allow_ACAO: false, // Access-Control-Allow-Origin, allows any server/client to access data from the web server.
 
