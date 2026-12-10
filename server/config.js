@@ -83,8 +83,8 @@ module.exports = {
                 }
             }
         },
-        {
-/*            share_client_server: false,
+/*        {
+           share_client_server: false,
             host: "localhost:3002",
             port: 3002,
             id: "lb",
@@ -347,17 +347,22 @@ module.exports = {
             bosses: ["summoner", "eliteSkimmer", "nestKeeper"],
             amount: [2, 2, 1], chance: 1, nameType: "a",
             message: "A strange trembling..."
-        }
-        /*{
+        },
+        {
             bosses: ["paladin", "freyja", "zaphkiel", "nyx", "theia"],
-            amount: [1], chance: 0.01,
+            amount: [1], chance: 0.3,
             message: "The world tremors as the celestials are reborn anew!",
         },
         {
             bosses: ["julius", "genghis", "napoleon"],
-            amount: [1], chance: 0.1,
+            amount: [1], chance: 0.5,
             message: "The darkness arrives as the realms are torn apart!",
-        }*/
+        },
+        {
+            bosses: ["ragnarok", "kronos"],
+            amount: [1], chance: 0.1,
+            message: "die.",
+        }
     ],
 
     // How many members a team can have in comparison to an unweighed team.
