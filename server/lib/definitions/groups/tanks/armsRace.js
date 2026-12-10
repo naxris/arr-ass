@@ -5663,7 +5663,93 @@ Class.wrench = {
         }
     ]
 };
-
+Class.thePooter = {
+    PARENT: "genericTank",
+    LABEL: "the pooter",
+    SHAPE: -8,
+    GUNS: [ 
+        {
+            POSITION: [0, 30, 1, 0, 0, 0, 0],
+        },
+        {
+            POSITION: [0, 30, 1, 0, 0, 180, 0],
+        },
+        {
+            POSITION: [0, 30, 1, 0, 0, -90, 0],
+        },
+        {
+            POSITION: [0, 30, 1, 0, 0, 90, 0],
+        },
+        {
+            POSITION: [0, 30, 1, 0, 0, -45, 0],
+        },
+        {
+            POSITION: [0, 30, 1, 0, 0, 135, 0],
+        },
+        {
+            POSITION: [0, 30, 1, 0, 0, 37.5, 0],
+        },
+        {
+            POSITION: [0, 30, 1, 0, 0, -142.5, 0],
+        },
+        {
+            POSITION: [0, 30, 1, 0, 0, 0, 0],
+            PROPERTIES: {
+                SHOOT_SETTINGS: combineStats([g.basic, g.destroyer, g.destroyer, g.destroyer]),
+                TYPE: "bullet",
+            },
+        },
+        {
+            POSITION: [0, 30, 1, 0, 0, 180, 0],
+            PROPERTIES: {
+                SHOOT_SETTINGS: combineStats([g.basic, g.destroyer, g.destroyer, g.destroyer]),
+                TYPE: "bullet",
+            },
+        },
+        {
+            POSITION: [0, 30, 1, 0, 0, 37.5, 0],
+            PROPERTIES: {
+                SHOOT_SETTINGS: combineStats([g.basic, g.destroyer, g.destroyer, g.destroyer]),
+                TYPE: "bullet",
+            },
+        },
+        {
+            POSITION: [0, 30, 1, 0, 0, -142.5, 0],
+            PROPERTIES: {
+                SHOOT_SETTINGS: combineStats([g.basic, g.destroyer, g.destroyer, g.destroyer]),
+                TYPE: "bullet",
+            },
+        },
+        {
+            POSITION: [0, 30, 1, 0, 0, -45, 0],
+            PROPERTIES: {
+                SHOOT_SETTINGS: combineStats([g.basic, g.destroyer, g.destroyer, g.destroyer]),
+                TYPE: "bullet",
+            },
+        },
+        {
+            POSITION: [0, 30, 1, 0, 0, 135, 0],
+            PROPERTIES: {
+                SHOOT_SETTINGS: combineStats([g.basic, g.destroyer, g.destroyer, g.destroyer]),
+                TYPE: "bullet",
+            },
+        },
+        {
+            POSITION: [0, 30, 1, 0, 0, -90, 0],
+            PROPERTIES: {
+                SHOOT_SETTINGS: combineStats([g.basic, g.destroyer, g.destroyer, g.destroyer]),
+                TYPE: "bullet",
+            },
+        },
+        {
+            POSITION: [0, 30, 1, 0, 0, 90, 0],
+            PROPERTIES: {
+                SHOOT_SETTINGS: combineStats([g.basic, g.destroyer, g.destroyer, g.destroyer]),
+                TYPE: "bullet",
+            },
+        },
+    ],
+}
 // Existing Upgrade Management
 if (!Config.arms_race) return;
 removeUpgrades("twin", 3, ["bulwark"]);
@@ -5768,7 +5854,7 @@ Class.trapGuard.UPGRADES_TIER_4 = [/*"garrison", "maw", "overtrapGuard", */"cust
 Class.trapper.UPGRADES_TIER_4 = ["megaTrapper"/*, "sawedOff"*/, "tricker"];
 Class.triAngle.UPGRADES_TIER_4 = ["avian"/*, "raven"*/, "phoenix"/*, "shoebill"*/];
 Class.triTrapper.UPGRADES_TIER_4 = [/*"triBarricade", "triMegaTrapper", "warkwarkwark"*/];
-Class.tripleTwin.UPGRADES_TIER_4 = ["quadTwin", "autoTriple", "bentTriple", "hewnTriple", "tripleFlankTwin", "tripleGunner", "warkwarkwark"];
+Class.tripleTwin.UPGRADES_TIER_4 = ["quadTwin", "autoTriple", "bentTriple", "hewnTriple", "tripleFlankTwin", "tripleGunner", "warkwarkwark", "thePooter"];
 Class.twin.UPGRADES_TIER_4 = ["duo"];
 Class.underseer.UPGRADES_TIER_4 = ["conductor", "conjurer"];
 
