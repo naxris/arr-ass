@@ -21,29 +21,29 @@ module.exports = [
 
     */
     {
-        key: process.env.SHINY,
+        key: process.env.green,
         permissionLevel: 4,
         class: "menu_shinyMember"
     },
     {
-        key: process.env.YOUTUBER,
+        key: process.env.doublesquare,
         permissionLevel: 4,
         class: "menu_youtuber"
     },
     {
-        key: process.env.BETA_TESTER,
+        key: process.env.testerofbeta,
         permissionLevel: 5,
         class: "menu_betaTester"
     },
     {
-        key: process.env.GAME_MOD,
+        key: process.env.evilburgerisred,
         class: "banHammer"
     },
     {
-        key: process.env.DEVELOPER,
+        key: process.env.iamthegreenestburger,
         permissionLevel: 8,
         class: "menu_special",
-        nameColor: "#FFFFFF",
+        nameColor: "#00FF1A",
         allowEditor: true
     }
 ];
