@@ -2,7 +2,7 @@ module.exports = {
     // Public
     index: "index.html", // Where the main menu is located (in the /public folder).
     host: "arr-ass.onrender.com", // Web server domain. If the host is 'localhost:NUMBER', the NUMBER must be the port setting.
-    port: 3000, // Which port to run the web server on.
+    port: process.env.PORT || 3000, // Which port to run the web server on.
 
     // Server
     broadcast_divisor: 1, // How often to send entity/camera updates, in ticks. 1 = every tick.
@@ -49,8 +49,8 @@ module.exports = {
     servers: [
         {
             share_client_server: false,
-            host: "localhost:3001",
-            port: 3001,
+            host: "arr-ass.onrender.com",
+            port: process.env.PORT || 3001,
             id: "la",
 
             region: "Local",
