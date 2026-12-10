@@ -22,6 +22,7 @@ module.exports = {
     max_fov: 25000, // Hard cap for camera FOV sent to clients.
     view_extra_margin: 150, // Extra margin beyond the visible viewport.
     editor: true, // Enable the editor at '[host]/ext/editor'.
+    share_client_server: true
 
     /* SERVER PROPERTIES INFORMATION - Make sure to change the host, port and id between servers!
 
