@@ -176,9 +176,7 @@ module.exports = {
                 allow_server_travel: true
             }
         }
-    ],
-*/
-    ],
+*/  ],
     // Web Server
     allow_ACAO: false, // Access-Control-Allow-Origin, allows any server/client to access data from the web server.
 
